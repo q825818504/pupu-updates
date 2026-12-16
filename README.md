@@ -5,6 +5,7 @@
 ## 新用户从这里开始
 
 1. 在「今天」点早餐、午餐、晚餐或加餐旁的加号，拍照选图或写一句话。核对份量后点对勾。
+   一句话可以写多道菜。左右滑动逐道核对，点「加入这餐」选好再确认，也可以全部记入。若想修改照片选区，在退出本次识别前点左下角返回即可找回原图。
    一次补记几餐时，按餐次写在同一条消息里。例如「昨天晚餐半碗米饭，今天早上两个鸡蛋」。可以分别核对，也可以一起确认。
 2. 去「我的」设目标和忌口。想知道是否要加餐，直接问底栏中间的噗噗。
 3. 到「厨房」把食材、饮品或零食放进库存。用「智能推荐」搭配，吃了再确认。
@@ -21,16 +22,16 @@
 - 请核对应用 ID `cn.pupu.assistant`。签名证书的 SHA-256 为 `a0d8515b180e135fd8c8f0bb0b7a8f967228acb2271eddd9a6bd8fbf5b745a01`。
 - APK 只通过发行版分发。此仓库不接收日记、模型凭据、健康记录或照片。
 
-## v2.0.2
+## v2.0.3
 
-拍照时 AI 没有认出食物，有本机候选就能点选再估算。为 120 种本机食物配上不同的手绘图。加水和撤销时只更新水杯与进度，保留餐食、贴纸和滚动位置。
+一次写下多道菜，左右滑动逐道核对、改份量、扫营养表或重算。可选几道记录，也可全部记入。拍照后返回可找回原图，取消裁剪不会重复识别。修正把一份当成一克的换算。AI 较慢时可先用参考值，支持停止和重试。
 
 支持 Android 8.0 及以上系统。保留现有应用，直接升级以保留记录。
 
-- ARM64 安卓手机 · [Gitee 下载](https://gitee.com/Alime17/pupu-updates/releases/download/v2.0.2/pupu-2.0.2-arm64.apk) · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.2/pupu-2.0.2-arm64.apk)  
-  SHA-256 `927838ac66ab797c2f50dcb0fe88a3785a2aa4cd9edd077d412130871230a7d5`
+- ARM64 安卓手机 · [Gitee 下载](https://gitee.com/Alime17/pupu-updates/releases/download/v2.0.3/pupu-2.0.3-arm64.apk) · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.3/pupu-2.0.3-arm64.apk)  
+  SHA-256 `1456194fec511ba336ee53ea146dd7dac64d8e4700c69770b36160c52bfbeb93`
 
-- 通用包 · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.2/pupu-2.0.2.apk)  
-  SHA-256 `fea87b394657f8963fd0f5d6a5fc54caa7f2ed87da077d2034bd16ea816c2794`
+- 通用包 · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.3/pupu-2.0.3.apk)  
+  SHA-256 `a997879c34341b6526bdf48813796392cf5cdef3b229c60197595f98cf5c6bb4`
 
 签名证书 SHA-256 `a0d8515b180e135fd8c8f0bb0b7a8f967228acb2271eddd9a6bd8fbf5b745a01`
