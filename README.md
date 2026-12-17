@@ -22,16 +22,16 @@
 - 请核对应用 ID `cn.pupu.assistant`。签名证书的 SHA-256 为 `a0d8515b180e135fd8c8f0bb0b7a8f967228acb2271eddd9a6bd8fbf5b745a01`。
 - APK 只通过发行版分发。此仓库不接收日记、模型凭据、健康记录或照片。
 
-## v2.0.3
+## v2.0.4
 
-一次写下多道菜，左右滑动逐道核对、改份量、扫营养表或重算。可选几道记录，也可全部记入。拍照后返回可找回原图，取消裁剪不会重复识别。修正把一份当成一克的换算。AI 较慢时可先用参考值，支持停止和重试。
+外卖扩充至 29 类、800 份搭配，新增菜名清单和跨餐次查找。厨房提供 400 道食谱，能按库存食材、用时、厨具和收藏筛选。修复切换营养侧重后推荐不变的问题，显示本份总量和每 100 千卡含量。对话换菜沿用原条件，改进忌口过滤和份量换算。
 
 支持 Android 8.0 及以上系统。保留现有应用，直接升级以保留记录。
 
-- ARM64 安卓手机 · [Gitee 下载](https://gitee.com/Alime17/pupu-updates/releases/download/v2.0.3/pupu-2.0.3-arm64.apk) · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.3/pupu-2.0.3-arm64.apk)  
-  SHA-256 `1456194fec511ba336ee53ea146dd7dac64d8e4700c69770b36160c52bfbeb93`
+- ARM64 安卓手机 · [Gitee 下载](https://gitee.com/Alime17/pupu-updates/releases/download/v2.0.4/pupu-2.0.4-arm64.apk) · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.4/pupu-2.0.4-arm64.apk)  
+  SHA-256 `1a71d2253cb3cff801f686f25b4a5ea5d3cfb135c78859424ad611865ad80b0f`
 
-- 通用包 · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.3/pupu-2.0.3.apk)  
-  SHA-256 `a997879c34341b6526bdf48813796392cf5cdef3b229c60197595f98cf5c6bb4`
+- 通用包 · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.4/pupu-2.0.4.apk)  
+  SHA-256 `f2600429b2141337dbbf5424bdb2175b5a6e8a3588b7bab50865e75a652f1913`
 
 签名证书 SHA-256 `a0d8515b180e135fd8c8f0bb0b7a8f967228acb2271eddd9a6bd8fbf5b745a01`
