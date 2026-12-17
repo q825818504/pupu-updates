@@ -18,20 +18,21 @@
 请只分享官方安装包。个人备份包含健康数据、日记和对话，应妥善保管。在线功能使用接收者在本机配置的模型，估算的能量和份量仅供记录参考。
 
 - 首次安装或从 1.8.0 及以前版本升级时，下载适配手机的 APK，按系统提示完成安装。要保留历史数据，请保留原应用并使用相同签名的版本。
-- 后续版本可由应用自动检查。自动安装受 Android 版本、安装来源权限和手机厂商策略影响，系统要求用户确认时仍需按提示操作。
+- 从 1.9.0 起，在「我的 → 应用更新」打开「自动更新」，接入非计费网络（通常是 Wi-Fi）。刚检查过且没有待安装版本时，通常会等 12 小时再自动检查。后台检查还受电量和系统调度影响。
+- 想立即更新可点「检查更新」。看到「允许安装更新」或「继续安装」时，按系统提示完成升级。直接覆盖安装可保留原有记录。
 - 请核对应用 ID `cn.pupu.assistant`。签名证书的 SHA-256 为 `a0d8515b180e135fd8c8f0bb0b7a8f967228acb2271eddd9a6bd8fbf5b745a01`。
 - APK 只通过发行版分发。此仓库不接收日记、模型凭据、健康记录或照片。
 
-## v2.0.4
+## v2.0.6
 
-外卖扩充至 29 类、800 份搭配，新增菜名清单和跨餐次查找。厨房提供 400 道食谱，能按库存食材、用时、厨具和收藏筛选。修复切换营养侧重后推荐不变的问题，显示本份总量和每 100 千卡含量。对话换菜沿用原条件，改进忌口过滤和份量换算。
+外卖和库存推荐可同时选两项营养侧重，匹配数量与菜名随选择更新。每日目标和每餐参考量跟随减重计划，可查看份量依据，设置每份热量和钠上限。改进忌口识别、跨日补记和重复提醒，修复睡眠误记为运动的问题。新增斤与公斤核对、分批到期日、多人做饭、连续撤销饮水、大字显示、可选本机草稿和逐餐明细导出。备份可排除对话。
 
 支持 Android 8.0 及以上系统。保留现有应用，直接升级以保留记录。
 
-- ARM64 安卓手机 · [Gitee 下载](https://gitee.com/Alime17/pupu-updates/releases/download/v2.0.4/pupu-2.0.4-arm64.apk) · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.4/pupu-2.0.4-arm64.apk)  
-  SHA-256 `1a71d2253cb3cff801f686f25b4a5ea5d3cfb135c78859424ad611865ad80b0f`
+- ARM64 安卓手机 · [Gitee 下载](https://gitee.com/Alime17/pupu-updates/releases/download/v2.0.6/pupu-2.0.6-arm64.apk) · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.6/pupu-2.0.6-arm64.apk)  
+  SHA-256 `5d20904bb168415ca722bcd3df82e15374ec4ceff3e924a24b92a23c4c1df8f5`
 
-- 通用包 · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.4/pupu-2.0.4.apk)  
-  SHA-256 `f2600429b2141337dbbf5424bdb2175b5a6e8a3588b7bab50865e75a652f1913`
+- 通用包 · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.6/pupu-2.0.6.apk)  
+  SHA-256 `c78d301b50eee7c9f66c00ed962aa6f35892d6332068556373b743923d0598eb`
 
 签名证书 SHA-256 `a0d8515b180e135fd8c8f0bb0b7a8f967228acb2271eddd9a6bd8fbf5b745a01`
