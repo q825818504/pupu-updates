@@ -23,16 +23,16 @@
 - 请核对应用 ID `cn.pupu.assistant`。签名证书的 SHA-256 为 `a0d8515b180e135fd8c8f0bb0b7a8f967228acb2271eddd9a6bd8fbf5b745a01`。
 - APK 只通过发行版分发。此仓库不接收日记、模型凭据、健康记录或照片。
 
-## v2.0.7
+## v2.0.8
 
-拍照和相册识餐会优先保留食物与碗盘，沿外沿去掉桌面。点「换贴纸」可切换合适的选区，拖动圆点调碗边，也可以涂抹补回、擦除、撤销和重做。修边不改变份量和营养。修复部分旧安卓系统读取更新安装包签名失败的问题。
+调整减重计划约束。自定义周数和达标日期都按实际天数反推每日缺口，只要求每日最大计划摄入高于基础代谢，过短目标会明确提示原因。每日目标文案区分计划摄入和可额外摄入额度，补充日期计划显示。保留 2.0.7 的整碗抠图、深色食物修复和碗边微调功能。
 
 支持 Android 8.0 及以上系统。保留现有应用，直接升级以保留记录。
 
-- ARM64 安卓手机 · [Gitee 下载](https://gitee.com/Alime17/pupu-updates/releases/download/v2.0.7/pupu-2.0.7-arm64.apk) · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.7/pupu-2.0.7-arm64.apk)  
-  SHA-256 `846d44bc5523beb46b8aedd15e40816a5a9516f616afd0b1699f1d554b8f743a`
+- ARM64 安卓手机 · [Gitee 下载](https://gitee.com/Alime17/pupu-updates/releases/download/v2.0.8/pupu-2.0.8-arm64.apk) · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.8/pupu-2.0.8-arm64.apk)  
+  SHA-256 `df2e85b10b7255fd290cc907409b46b7226caab8b1793a81949fca4b9624b8d5`
 
-- 通用包 · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.7/pupu-2.0.7.apk)  
-  SHA-256 `dbc8e5ce6d464cef974af04cb0d2efcde530e1f971fab7f5358f4f6bfbfbfef4`
+- 通用包 · [GitHub 下载](https://github.com/q825818504/pupu-updates/releases/download/v2.0.8/pupu-2.0.8.apk)  
+  SHA-256 `ce6623ffcc90e7a30ede3560f076c8d77b774259e26944b9e542494cb983f7fe`
 
 签名证书 SHA-256 `a0d8515b180e135fd8c8f0bb0b7a8f967228acb2271eddd9a6bd8fbf5b745a01`
